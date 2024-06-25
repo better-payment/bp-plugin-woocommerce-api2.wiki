@@ -8,6 +8,8 @@ Collection of DOB or Gender should be enabled, if risk checks are enabled for th
 
 You will also have to provide CREDITOR_ID as well as COMPANY_NAME so that the mandate agreements can represent these values.
 
+![image (4)](https://github.com/better-payment/bp-plugin-woocommerce-api2/assets/16888495/ed99af2a-27ae-4bc0-a09d-b69cd9ae5cec)
+
 ## Payment Flow
 
 Once the customers reach to checkout page they will need to accept the terms and conditions of the legal SEPA mandate text and then enter their IBAN and BIC(optional) to perform the payment.
