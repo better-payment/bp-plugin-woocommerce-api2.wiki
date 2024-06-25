@@ -8,6 +8,9 @@ Collection of DOB or Gender should be enabled, if risk checks are enabled for th
 
 You can also configure if the customer should receive payment instructions upon a payment request, in case they have to manually transfer the due amount to your bank accounts provided in the configurations.
 
+![image (3)](https://github.com/better-payment/bp-plugin-woocommerce-api2/assets/16888495/4aac83b4-c86a-4a97-b532-819acb38071a)
+
+
 ## Payment Flow
 
 Once the customers reach to checkout page and click to pay button, they will reach the confirmation page, as long as the risk checks have been successful.
