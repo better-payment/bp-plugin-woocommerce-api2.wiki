@@ -1,0 +1,1 @@
+Installation of the plugin is done through a ZIP file which you can download by navigating to [Github Releases](https://github.com/better-payment/bp-plugin-woocommerce/releases) page of the repository for the plugin.

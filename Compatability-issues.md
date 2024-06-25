@@ -1,0 +1,2 @@
+No compatibility issues are reported yet. If you are faced with any issues in regards to our plugin, please
+open an issue in [our issue board](https://github.com/better-payment/bp-plugin-woocommerce-api2/issues).

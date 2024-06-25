@@ -1,0 +1,1 @@
+You can either mail helpdesk@betterpayment.de, open an issue in [our issue board](https://github.com/better-payment/bp-plugin-woocommerce-api2/issues).
