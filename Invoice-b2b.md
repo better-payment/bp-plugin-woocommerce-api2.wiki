@@ -1,6 +1,10 @@
 ## Configuration
 
-Make sure the plugin is installed, payment method is activated in your Better Payment dashboard as well as in the plugin.
+Make sure the plugin is installed, payment method is activated in your Better Payment dashboard as well as in the WooCommerce plugin settings under Payments.
+
+You will have to configure this payment method based on your preferences by navigating to WooCommerce's Payments configurations.
+
+You can also configure if the customer should receive payment instructions upon a payment request, in case they have to manually transfer the due amount to your bank accounts provided in the configurations.
 
 ## Payment Flow
 

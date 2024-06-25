@@ -1,6 +1,10 @@
 ## Configuration
 
-Make sure the plugin is installed, payment method is activated in your Better Payment dashboard as well as in the plugin.
+Make sure the plugin is installed, payment method is activated in your Better Payment dashboard as well as in the WooCommerce plugin settings under Payments.
+
+You will have to configure this payment method based on your preferences by navigating to WooCommerce's Payments configurations.
+
+You will also have to provide CREDITOR_ID as well as COMPANY_NAME so that the mandate agreements can represent these values.
 
 ## Payment Flow
 
