@@ -10,6 +10,7 @@ Better Payment Plugin
 ## Installation
 
 - [Github Releases](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Github-releases)
+- [Installation Instructions](Installation-instructions)
 
 ## Configuration
 
