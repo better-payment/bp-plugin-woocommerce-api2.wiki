@@ -10,6 +10,9 @@ To help you make the most of these settings, we have provided a detailed explana
 
 Navigate to **WooCommerce** tab in your sidebar in Wordpress admin panel and navigate to **Settings**, then to **Integration** tab. You can then see **Better Payment** mentioned in the links below.
 
+![image (2)](https://github.com/better-payment/bp-plugin-woocommerce-api2/assets/16888495/3b812394-43f6-43ea-a2fd-55d38000a617)
+
+
 ### Base Configuration
 
 |Config|Default|Description|
