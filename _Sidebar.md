@@ -29,6 +29,7 @@ Better Payment Plugin
 - [Paydirekt](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Paydirekt)
 - [Giropay](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Giropay)
 - [Sofort](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Sofort)
+- [Aiia](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Aiia)
 - [Request to Pay](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Requesttopay)
 - [Additional Payment Methods](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Additional-payment-methods)
 
