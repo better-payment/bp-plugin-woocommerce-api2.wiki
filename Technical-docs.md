@@ -1,1 +1,3 @@
-# How to add new payment method
+# How to add new async payment method
+1. Add payment method main class file in `includes/payment-gateways`. Follow the class structure and naming (`Ctrl+C` & `Ctrl+V` 😉) from other async payment methods (i.e. Credit Card). Shortcode, name, description should be defined in this file.
+2. Include that file in the `init()` method of plugin base class file - `bp-plugin-woocommerce-api2.php`. Then add it to `$methods` array in `add_betterpayment_gateways()`.
