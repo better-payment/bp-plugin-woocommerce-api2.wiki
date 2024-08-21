@@ -3,4 +3,5 @@
 2. Include that file in the `init()` method of plugin base class file - `bp-plugin-woocommerce-api2.php`. Then add it to `$methods` array in `add_betterpayment_gateways()`.
 3. Generate, translate and compile strings used (name & description). As a result strings should be added to .pot file, then compiled into corresponding locale .po file. 
 
-I guess that's it :)
+<small>I guess that's it :)</small>
+<small>This is small text</small>
