@@ -44,6 +44,10 @@ Better Payment Plugin
 - [Collection of DOB](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Collection-of-dob)
 - [Collection of Gender](Collection-of-gender)
 
+## Developer Guide
+
+- [Technical Documentation for Contributors](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Technical-docs)
+
 ## Help
 
 - [Opening an issue](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Opening-an-issue)
