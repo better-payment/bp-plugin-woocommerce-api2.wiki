@@ -8,3 +8,5 @@ wp i18n make-pot . languages/bp-plugin-woocommerce-api2.pot
 As a result new strings should be added to .pot file. Using [Poedit](https://poedit.net/) load existing language's .po file from .pot file, then add translations. It should automatically compile into .mo file. 
 
 I guess that's it :)
+
+# How Apple Pay works as express checkout button?
