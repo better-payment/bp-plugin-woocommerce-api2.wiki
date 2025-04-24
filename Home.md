@@ -35,6 +35,7 @@ If you are a contributing developer, we suggest you go through all available doc
 - [Aiia](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Aiia)
 - [Request to Pay](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Requesttopay)
 - [Apple Pay](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Applepay)
+- [Google Pay](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Googlepay)
 - [Additional Payment Methods](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Additional-payment-methods)
 
 ## Payment Actions
