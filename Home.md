@@ -52,6 +52,7 @@ If you are a contributing developer, we suggest you go through all available doc
 
 ## Help
 
+- [Compatibility Tests](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Compatability-tests)
 - [Opening an issue](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Opening-an-issue)
 - [Support](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Support)
 - [Compatibility Issues](https://github.com/better-payment/bp-plugin-woocommerce-api2/wiki/Compatability-issues)
